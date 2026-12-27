@@ -132,3 +132,23 @@ const S = {
 };
 export const scene = (id, i) => { const f = S[id]?.[i]; return f ? `<svg viewBox="0 0 800 560" role="img" aria-hidden="true" preserveAspectRatio="xMidYMid slice">${f()}</svg>` : ''; };
 export const hasScene = (id, i) => !!S[id]?.[i];
+
+// ---------- Tranh trang chào: cả lớp đọc sách dưới gốc cây ----------
+const book = (c, y = -62, w = 34) => `<g transform="translate(0 ${y})"><path d="M${-w - 4} -20Q${-w / 2} -28 0 -18Q${w / 2} -28 ${w + 4} -20V20Q${w / 2} 12 0 22Q${-w / 2} 12 ${-w - 4} 20z" fill="${c}"/><path d="M0 -18V22" stroke="#00000030" stroke-width="3"/><path d="M${-w + 5} -23Q${-w / 2} -30 0 -21Q${w / 2} -30 ${w - 5} -23" stroke="#fff" stroke-width="5" fill="none"/></g>`;
+const reader = (c, o) => person({ kneel: true, l: 8, r: 8, ...o, hold: book(c) });
+const flyBook = (x, y, s, c, r) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})"><g class="bob"><path d="M0 0Q-26 -26 -62 -14V22Q-26 10 0 34Q26 10 62 22V-14Q26 -26 0 0z" fill="${c}"/><path d="M0 -4Q-24 -26 -54 -17V13Q-24 4 0 26Q24 4 54 13V-17Q24 -26 0 -4z" fill="#fffdf6"/><path d="M0 -4V26M-44 -8Q-24 -12 -10 0M-44 2Q-24 -2 -10 10M44 -8Q24 -12 10 0M44 2Q24 -2 10 10" stroke="#c9b28a" stroke-width="3" fill="none"/></g></g>`;
+const pile = (x, y, cs) => cs.map((c, i) => `<g transform="translate(${x + (i % 2) * 7} ${y - i * 17})"><rect x="-44" y="-17" width="88" height="16" rx="4" fill="${c}"/><rect x="-36" y="-13" width="76" height="8" fill="#fffdf6"/></g>`).join('');
+export const welcome = () => `<svg viewBox="0 0 900 600" aria-hidden="true" preserveAspectRatio="xMidYMax meet">
+  <path d="M-900 440Q-500 350 -120 420T500 400T1100 410T1900 400V640H-900z" fill="#a9d8a0"/><path d="M-900 500Q-400 440 100 490T900 470T1900 490V700H-900z" fill="#86c274"/>
+  <path d="M585 520Q612 380 580 250H672Q646 380 690 520Q640 508 585 520z" fill="#8a5a3a"/><path d="M606 330L520 240M646 320L742 236" stroke="#8a5a3a" stroke-width="24" stroke-linecap="round"/>
+  <g fill="#4f9a4d"><circle cx="490" cy="196" r="92"/><circle cx="780" cy="196" r="92"/><circle cx="630" cy="120" r="126"/><circle cx="630" cy="226" r="92"/></g><g fill="#6bb65f"><circle cx="470" cy="170" r="58"/><circle cx="742" cy="154" r="62"/><circle cx="604" cy="82" r="72"/></g><g fill="#8fcd78"><circle cx="452" cy="146" r="22"/><circle cx="724" cy="124" r="24"/><circle cx="582" cy="52" r="28"/></g>
+  ${['#f4b32c', '#e2572f', '#3f86b5', '#e58fa6', '#f4b32c'].map((c, i) => `<g class="sway" style="transform-box:fill-box;transform-origin:top"><path d="M${460 + i * 86} ${244 + (i % 2) * 18}v34" stroke="#7a5a3a" stroke-width="3"/><path d="M${442 + i * 86} ${278 + (i % 2) * 18}q9 -5 18 1q9 -6 18 -1v25q-9 -5 -18 1q-9 -6 -18 -1z" fill="${c}"/></g>`).join('')}
+  ${flyBook(120, 150, .95, '#e2572f', -12)}${flyBook(300, 70, .7, '#3f86b5', 10)}${flyBook(330, 250, .6, '#f4b32c', -6)}
+  ${person({ x: 632, y: 535, s: 1.62, robe: '#e58fa6', style: 'dai', l: 14, r: 14, face: 'cuoi', hold: book('#c23522', -66, 30) })}
+  ${reader('#f4b32c', { x: 250, y: 556, s: 1.22, shirt: '#fdfdfd', pants: '#27466e', style: 'bim', face: 'cuoi' })}
+  ${reader('#3f86b5', { x: 410, y: 574, s: 1.28, shirt: '#e08a3c', pants: '#4b4038' })}
+  ${reader('#5f9f6b', { x: 820, y: 570, s: 1.24, shirt: '#3f86b5', pants: '#27364f', face: 'cuoi' })}
+  ${reader('#8a3f66', { x: 98, y: 578, s: 1.12, shirt: '#8fc7b0', pants: '#4b4038', style: 'bui', face: 'ngac' })}
+  ${pile(516, 590, ['#c23522', '#f4b32c', '#3f86b5'])}${pile(730, 594, ['#5f9f6b', '#e58fa6'])}
+</svg>`;
+export const teacherArt = () => `<svg viewBox="-110 -330 220 340" aria-hidden="true">${person({ x: 0, y: 0, s: 1.55, robe: '#e58fa6', style: 'dai', l: 14, r: 14, face: 'cuoi', hold: book('#17564a', -66, 30) })}</svg>`;

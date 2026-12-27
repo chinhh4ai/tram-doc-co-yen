@@ -1,4 +1,4 @@
-import { scene } from './art.js';
+import { scene, welcome, teacherArt } from './art.js';
 const $ = s => document.querySelector(s), app = $('#app');
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const api = async (u, body) => { const r = await fetch('/api/' + u, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {}); const j = await r.json(); if (!r.ok) throw Error(j.error); return j; };
@@ -20,10 +20,14 @@ const label = b => ({ local: 'Đọc ngay', embed: 'Đọc trong khung', link: '
 const card = b => `<article class="book"><div class="cover" style="--c:${colors[b.theme - 1]}">${b.cover ? `<img src="${esc(b.cover)}" alt="" loading="lazy">` : scene(b.id, 0) || (b.photo ? `<img src="${esc(b.photo)}" alt="" loading="lazy">` : esc(b.title))}</div><div><h3>${esc(b.title)}</h3><small>${esc(b.author)}</small><small>${kinds[b.kind]} · ${esc(S.themes[b.theme - 1])}</small><div class="go"><a class="btn ${b.mode === 'local' || b.mode === 'embed' ? '' : 'alt'}" href="#/doc/${b.id}">${label(b)}</a></div></div></article>`;
 
 function login() {
-  app.innerHTML = `<h1>Chào em, hôm nay mình đọc gì?</h1><p class="mut">Tìm và chọn đúng tên của em để mở nhật ký.</p><label class="find">Tìm tên<input id="find" type="search" autocomplete="off" placeholder="Ví dụ: Ngân"></label><div class="names">${S.students.map(s => `<button data-id="${s.id}"><small>${s.id}</small>${esc(s.alias)}</button>`).join('')}</div>${S.sample ? `<p class="mut" style="margin-top:16px">Muốn xem thử? <button class="alt" data-id="${S.sample.id}">Mở tài khoản mẫu</button></p>` : ''}
-  <h2>Dành cho cô ${esc(S.teacher)}</h2><form class="row"><label>Mã giáo viên<input name="pin" type="password" autocomplete="off" required></label><button>Vào bảng của cô</button></form>`;
+  const w = S.weeks[S.week - 1], tint = ['#17564a', '#b8432f', '#2f5f8a', '#8a3f66', '#8a5f0c', '#5a4a86'];
+  const tag = s => { const p = s.alias.split(' '), last = p.pop(); return `<button data-id="${s.id}" aria-label="${esc(s.alias)}" style="--c:${tint[(s.id * 5) % 6]}"><i aria-hidden="true">${esc(last[0])}</i><span><small>${esc(p.join(' '))}</small><b>${esc(last)}</b></span></button>`; };
+  app.innerHTML = `<section class="hero"><div class="heroin"><div class="say"><h1>Chào em,<br>hôm nay mình đọc gì?</h1><p>Mở một cuốn sách, gặp một người bạn mới. Cô Yến và cả lớp 4/9 đang chờ em ở trạm đọc.</p><a class="btn go" href="#chon-ten">Chọn tên của em</a><p class="week"><b>Nhiệm vụ tuần ${w.week}</b>${esc(w.task)}</p></div><div class="scene">${welcome()}</div></div></section>
+  <section class="pick" id="chon-ten"><div class="pickhead"><h2>Em là bạn nào?</h2><label class="find"><span class="sr">Tìm tên của em</span><input id="find" type="search" autocomplete="off" placeholder="Gõ tên để tìm, ví dụ: Ngân"></label></div><div class="names">${S.students.map(tag).join('')}</div><p id="none" class="mut" hidden>Không thấy tên này. Em thử gõ lại hoặc hỏi cô nhé.</p>${S.sample ? `<p class="mut trial">Muốn xem thử? <button class="alt" data-id="${S.sample.id}">Mở tài khoản mẫu</button></p>` : ''}</section>
+  <section class="cogiao"><div class="face">${teacherArt()}</div><div><h2>Góc của cô ${esc(S.teacher)}</h2><p>Giao nhiệm vụ tuần, đọc nhật ký và tặng sao cho các em.</p><form class="row"><label>Mã giáo viên<input name="pin" type="password" autocomplete="off" required></label><button>Vào bảng của cô</button></form></div></section>`;
+  $('.go').onclick = e => { e.preventDefault(); $('#find').focus({ preventScroll: true }); $('#chon-ten').scrollIntoView(); };
   const plain = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replaceAll('đ', 'd');
-  $('#find').oninput = e => app.querySelectorAll('.names button').forEach(b => b.hidden = !plain(b.textContent).includes(plain(e.target.value.trim())));
+  $('#find').oninput = e => { let n = 0; app.querySelectorAll('.names button').forEach(b => { b.hidden = !plain(b.getAttribute('aria-label')).includes(plain(e.target.value.trim())); n += !b.hidden; }); $('#none').hidden = n > 0; };
   const enter = b => attempt(async () => { await api('login', b()); await load(); go('#/'); });
   app.querySelectorAll('[data-id]').forEach(b => b.onclick = enter(() => ({ role: 'student', id: +b.dataset.id })));
   const f = app.querySelector('form'); f.onsubmit = e => enter(() => ({ role: 'teacher', pin: f.pin.value }))(e);

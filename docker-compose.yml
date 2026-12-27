@@ -5,7 +5,7 @@ services:
     build: .
     image: nhat-ky-doc:0.1.0
     environment:
-      TEACHER_PIN: ${TEACHER_PIN:-4949}
+      TEACHER_PIN: ${TEACHER_PIN:-200490}
       ROSTER_PATH: /run/private/lop-4-9.json
     ports:
       - "127.0.0.1:${APP_PORT:-8095}:3000"
