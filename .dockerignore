@@ -1,0 +1,8 @@
+node_modules
+*.db
+*.db-*
+!data/initial.db
+.env
+.git
+README.md
+private

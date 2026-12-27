@@ -1,0 +1,8 @@
+.env
+private/*
+!private/.gitkeep
+*.db
+*.db-*
+!data/initial.db
+node_modules
+.DS_Store

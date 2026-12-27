@@ -1,0 +1,46 @@
+{
+ "photos": {
+  "ngu-hanh-son": {
+   "0": {
+    "src": "photos/toan-canh.jpg",
+    "by": "Viethavvh",
+    "license": "Phạm vi công cộng",
+    "url": "https://commons.wikimedia.org/wiki/File:Ngu_hanh_son_toan_canh.jpg",
+    "alt": "Toàn cảnh các ngọn núi Ngũ Hành Sơn"
+   },
+   "1": {
+    "src": "photos/chua.jpg",
+    "by": "Christophe95",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ngu_Hanh_Son_Pagoda.jpg",
+    "alt": "Ngôi chùa có sân vườn xanh ở Ngũ Hành Sơn"
+   },
+   "2": {
+    "src": "photos/huyen-khong.jpg",
+    "by": "Vyacheslav Argenberg",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Sunlight_Huyen_Khong_Cave.jpg",
+    "alt": "Tia nắng chiếu vào động Huyền Không"
+   }
+  }
+ },
+ "words": {
+  "nối ngôi": "lên làm vua thay cho vua trước.",
+  "bệ hạ": "cách gọi vua khi nói chuyện với vua.",
+  "hiền minh": "có đức độ và sáng suốt.",
+  "gia tài": "của cải của một gia đình.",
+  "ba gang": "gang là khoảng cách từ đầu ngón cái đến đầu ngón giữa khi xòe bàn tay.",
+  "phú ông": "người đàn ông giàu có ở làng quê ngày xưa.",
+  "quần quật": "làm việc vất vả, liên tục, không nghỉ.",
+  "đốt tre": "đoạn tre nằm giữa hai mắt tre.",
+  "kinh đô": "thành phố nơi nhà vua ở và làm việc.",
+  "om sòm": "ầm ĩ, gây chú ý.",
+  "danh thắng": "nơi có cảnh đẹp nổi tiếng.",
+  "đá cẩm thạch": "loại đá có vân đẹp, thường dùng để tạc tượng.",
+  "mỹ nghệ": "nghề làm đồ vật đẹp, tinh xảo bằng tay.",
+  "từ khóa": "từ quan trọng dùng để tìm thông tin.",
+  "nhiễu điều": "tấm vải lụa màu đỏ.",
+  "giá gương": "khung để đặt chiếc gương soi.",
+  "giỗ tổ": "ngày tưởng nhớ các Vua Hùng, mùng 10 tháng 3 âm lịch."
+ }
+}

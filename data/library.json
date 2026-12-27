@@ -1,0 +1,857 @@
+{
+ "themes": [
+  "Mỗi người một vẻ",
+  "Trải nghiệm và khám phá",
+  "Niềm vui sáng tạo",
+  "Chắp cánh ước mơ",
+  "Sống để yêu thương",
+  "Uống nước nhớ nguồn",
+  "Quê hương trong tôi",
+  "Vì một thế giới bình yên"
+ ],
+ "weeks": [
+  {
+   "week": 1,
+   "theme": 1,
+   "task": "Tìm đọc tác phẩm về con người."
+  },
+  {
+   "week": 2,
+   "theme": 1,
+   "task": "Tìm đọc tác phẩm về tính cách của nhân vật."
+  },
+  {
+   "week": 3,
+   "theme": 1,
+   "task": "Phỏng vấn các bạn về tác phẩm đã đọc."
+  },
+  {
+   "week": 4,
+   "theme": 1,
+   "task": "Tìm đọc tác phẩm về những người sống vì hạnh phúc của người khác."
+  },
+  {
+   "week": 5,
+   "theme": 2,
+   "task": "Tìm đọc tác phẩm về trải nghiệm, khám phá."
+  },
+  {
+   "week": 6,
+   "theme": 2,
+   "task": "Tìm đọc tác phẩm miêu tả vẻ đẹp của cây cối, thiên nhiên."
+  },
+  {
+   "week": 7,
+   "theme": 2,
+   "task": "Tìm đọc về danh lam thắng cảnh ở Đà Nẵng."
+  },
+  {
+   "week": 8,
+   "theme": 2,
+   "task": "Chia sẻ với bạn về tác phẩm em đã đọc."
+  },
+  {
+   "week": 9,
+   "theme": 2,
+   "task": "Ôn tập: đọc lại tác phẩm em thích nhất."
+  },
+  {
+   "week": 10,
+   "theme": 3,
+   "task": "Tìm đọc tác phẩm về sự sáng tạo."
+  },
+  {
+   "week": 11,
+   "theme": 3,
+   "task": "Tìm đọc tác phẩm về niềm vui."
+  },
+  {
+   "week": 12,
+   "theme": 3,
+   "task": "Tìm đọc về việc chăm sóc cây xanh, động vật hoang dã."
+  },
+  {
+   "week": 13,
+   "theme": 3,
+   "task": "Chia sẻ với bạn về tác phẩm em đã đọc."
+  },
+  {
+   "week": 14,
+   "theme": 4,
+   "task": "Tìm đọc tác phẩm về ý chí, nghị lực vươn lên."
+  },
+  {
+   "week": 15,
+   "theme": 4,
+   "task": "Phỏng vấn bạn về tác phẩm bạn đã đọc."
+  },
+  {
+   "week": 16,
+   "theme": 4,
+   "task": "Tìm đọc tác phẩm về sự chia sẻ, giúp đỡ lẫn nhau."
+  },
+  {
+   "week": 17,
+   "theme": 4,
+   "task": "Tìm đọc tác phẩm về tình cảm gia đình."
+  },
+  {
+   "week": 18,
+   "theme": 4,
+   "task": "Ôn tập học kì 1: giới thiệu cuốn sách em nhớ nhất."
+  },
+  {
+   "week": 19,
+   "theme": 5,
+   "task": "Tìm đọc về lòng yêu nước và những công dân gương mẫu."
+  },
+  {
+   "week": 20,
+   "theme": 5,
+   "task": "Tìm đọc về trẻ em và việc bảo vệ, chăm sóc trẻ em."
+  },
+  {
+   "week": 21,
+   "theme": 5,
+   "task": "Tìm đọc tác phẩm về nghề nghiệp."
+  },
+  {
+   "week": 22,
+   "theme": 5,
+   "task": "Tìm đọc về bảo vệ trật tự, an toàn trong cuộc sống."
+  },
+  {
+   "week": 23,
+   "theme": 6,
+   "task": "Tìm đọc về sự hi sinh để bảo vệ Tổ quốc, biển đảo."
+  },
+  {
+   "week": 24,
+   "theme": 6,
+   "task": "Tìm đọc về việc phân xử, giải quyết bất đồng."
+  },
+  {
+   "week": 25,
+   "theme": 6,
+   "task": "Tìm ca dao, tục ngữ về truyền thống tốt đẹp."
+  },
+  {
+   "week": 26,
+   "theme": 6,
+   "task": "Tìm đọc về truyền thống tốt đẹp của dân tộc."
+  },
+  {
+   "week": 27,
+   "theme": 6,
+   "task": "Phỏng vấn bạn về những cuốn sách bạn đã đọc."
+  },
+  {
+   "week": 28,
+   "theme": 6,
+   "task": "Ôn tập: chọn đọc lại một tác phẩm."
+  },
+  {
+   "week": 29,
+   "theme": 7,
+   "task": "Tìm đọc về quê hương, đất nước."
+  },
+  {
+   "week": 30,
+   "theme": 7,
+   "task": "Tìm đọc về việc bảo vệ quê hương, đất nước."
+  },
+  {
+   "week": 31,
+   "theme": 7,
+   "task": "Chia sẻ kiến thức thú vị em đọc được."
+  },
+  {
+   "week": 32,
+   "theme": 8,
+   "task": "Đọc câu chuyện về hòa bình."
+  },
+  {
+   "week": 33,
+   "theme": 8,
+   "task": "Tìm đọc về thiếu nhi chăm học, chăm làm."
+  },
+  {
+   "week": 34,
+   "theme": 8,
+   "task": "Tìm đọc về những tấm gương xây dựng, bảo vệ đất nước."
+  },
+  {
+   "week": 35,
+   "theme": 8,
+   "task": "Ôn tập: sáng tác một câu chuyện ngắn về chủ đề tự do."
+  }
+ ],
+ "books": [
+  {
+   "id": "hat-thoc-giong",
+   "title": "Những hạt thóc giống",
+   "author": "Truyện dân gian",
+   "theme": 3,
+   "kind": "van-hoc",
+   "mode": "local",
+   "story": "hat-thoc-giong",
+   "desc": "Chú bé Chôm dám nói thật khi không ai dám.",
+   "source": "Kể lại từ truyện dân gian",
+   "link": null,
+   "weeks": [
+    11,
+    1
+   ]
+  },
+  {
+   "id": "cay-khe",
+   "title": "Cây khế",
+   "author": "Truyện dân gian",
+   "theme": 5,
+   "kind": "van-hoc",
+   "mode": "local",
+   "story": "cay-khe",
+   "desc": "Ăn một quả, trả cục vàng, may túi ba gang.",
+   "source": "Kể lại từ truyện dân gian",
+   "link": null,
+   "weeks": [
+    17,
+    16
+   ]
+  },
+  {
+   "id": "tre-tram-dot",
+   "title": "Cây tre trăm đốt",
+   "author": "Truyện dân gian",
+   "theme": 1,
+   "kind": "van-hoc",
+   "mode": "local",
+   "story": "tre-tram-dot",
+   "desc": "Câu thần chú kì diệu và bài học giữ lời hứa.",
+   "source": "Kể lại từ truyện dân gian",
+   "link": null,
+   "weeks": []
+  },
+  {
+   "id": "cau-be-thong-minh",
+   "title": "Cậu bé thông minh",
+   "author": "Truyện dân gian",
+   "theme": 6,
+   "kind": "van-hoc",
+   "mode": "local",
+   "story": "cau-be-thong-minh",
+   "desc": "Cậu bé giải những câu đố oái oăm của nhà vua.",
+   "source": "Kể lại từ truyện dân gian",
+   "link": null,
+   "weeks": [
+    24
+   ]
+  },
+  {
+   "id": "ca-dao",
+   "title": "Ca dao về tình thân và đoàn kết",
+   "author": "Truyện dân gian",
+   "theme": 6,
+   "kind": "van-hoc",
+   "mode": "local",
+   "story": "ca-dao",
+   "desc": "Những câu ca dao quen thuộc để đọc và học thuộc.",
+   "source": "Ca dao Việt Nam",
+   "link": null,
+   "weeks": [
+    17,
+    25
+   ]
+  },
+  {
+   "id": "ngu-hanh-son",
+   "title": "Ngũ Hành Sơn – danh thắng Đà Nẵng",
+   "author": "Tủ sách lớp 4/9",
+   "theme": 2,
+   "kind": "thong-tin",
+   "mode": "local",
+   "story": "ngu-hanh-son",
+   "desc": "Khám phá những ngọn núi bên bờ biển Đà Nẵng.",
+   "source": "Bài đọc thông tin",
+   "link": null,
+   "photo": "photos/toan-canh.jpg",
+   "weeks": [
+    7
+   ]
+  },
+  {
+   "id": "tim-tin-an-toan",
+   "title": "Tìm bài đọc trên mạng an toàn",
+   "author": "Tủ sách lớp 4/9",
+   "theme": 3,
+   "kind": "thong-tin",
+   "mode": "local",
+   "story": "tim-tin-an-toan",
+   "desc": "Chọn từ khóa và nhận diện trang web đáng tin.",
+   "source": "Bài đọc thông tin",
+   "link": null,
+   "weeks": []
+  },
+  {
+   "id": "sw-35185",
+   "title": "Biển Ở Đâu?",
+   "author": "Đỗ Giáp Nhất",
+   "theme": 2,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/35185-bien-o-dau?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/35185-bien-o-dau",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/128565/size2/1846c85eeb6d6751a5d2ea8e7235c6ac.jpg",
+   "desc": "Một ngày, khi mùa đông đến, bé Mây thấy bản làng của mình thật xấu, xấu như con mèo màu tro. Mây hỏi thầy giáo bản của thầy ở đâu. Thầy giáo trả lời rằng thầy từ miền…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-35233",
+   "title": "Cái Hạt Đi Lạc",
+   "author": "Shannon David",
+   "theme": 2,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/35233-cai-hat-di-lac?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/35233-cai-hat-di-lac",
+   "cover": "https://static.storyweaver.org.in/illustration_crops/120473/size2/04d2660515398946bc265fe20280ed66.jpg",
+   "desc": "Trên đường đi học về, bé tìm được một cái hạt gì lạ lắm. Bé tò mò không biết đây là hạt cây gì nhỉ. Cả nhà cũng chẳng ai biết đây là hạt gì. Thế cái hạt này từ đâu đến…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-194897",
+   "title": "Một đêm không trăng",
+   "author": "Shreya Yadav",
+   "theme": 2,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/194897-the-night-the-moon-went-missing?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/194897-the-night-the-moon-went-missing",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/85034/size2/3d21e461e24f11386172abfe1e74d4b4.jpg",
+   "desc": "Một đêm, mặt trăng không còn mọc lên từ biển nữa. Mashi và người bạn cá bay Uchli quyết định phải đi tìm. Nhưng làm sao để tìm được mặt trăng trong đêm đen không ánh…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-609551",
+   "title": "Lạc Vào Thế Giới Mạng",
+   "author": "Kris Stokes, Madhurima Chakraborty",
+   "theme": 3,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/609551-lac-vao-the-gioi-mang?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/609551-lac-vao-the-gioi-mang",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/181775/size2/f1f3e98219874cda59f16f00331eea98.jpg",
+   "desc": "Kunal bị lạc vào thế giới Mạng và không biết làm cách nào để thoát ra. Cùng tham gia vào chuyến du hành thế giới Mạng khoa học viễn tưởng, nơi cậu cố gắng tìm đường về…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-59034",
+   "title": "Muttajji bao nhiêu tuổi?",
+   "author": "Roopa Pai",
+   "theme": 3,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/59034-muttajji-bao-nhieu-tuoi?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/59034-muttajji-bao-nhieu-tuoi",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/723800/size2/30b6242b35da965c70816bf0f26308c3.jpg",
+   "desc": "Putta và Putti biết rằng Muttajji rất, rất già rồi. Nhưng chính xác là bà ấy BAO NHIÊU tuổi? Cùng tham gia hành trình điều tra thú vị bằng toán học của cặp song sinh dựa…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": [
+    17
+   ]
+  },
+  {
+   "id": "sw-622135",
+   "title": "Muôn sắc xanh",
+   "author": "Rya Jetha",
+   "theme": 3,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/622135-muon-sac-xanh?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/622135-muon-sac-xanh",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/718464/size2/347a0a585fadb43ad09779f4df38781d.jpg",
+   "desc": "Không khí trong thành phố trở nên xám xịt và bị ô nhiễm. Nayantara và Aliza cảm thấy ngột ngạt. Họ mơ về những chiếc lá cây có thể sản xuất ra ô-xi và năng lượng sạch cả…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": [
+    10
+   ]
+  },
+  {
+   "id": "sw-620675",
+   "title": "Cuộc gọi của tôi đi đâu?",
+   "author": "Samidha Gunjal",
+   "theme": 3,
+   "kind": "thong-tin",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/620675-cuoc-goi-cua-toi-di-dau?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/620675-cuoc-goi-cua-toi-di-dau",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/216365/size2/d4a5d158d2688512fdccc901a63c125c.jpg",
+   "desc": "Khi chúng ta thực hiện cuộc gọi, giọng của ta có thể di chuyển đến những nơi cách rất xa. Bạn có bao giờ tự hỏi, làm cách nào mà điện thoại di dộng có thể đưa giọng nói…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-622138",
+   "title": "Ira điều tra thứ vô hình",
+   "author": "Menaka Raman",
+   "theme": 3,
+   "kind": "thong-tin",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/622138-ira-dieu-tra-thu-vo-hinh?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/622138-ira-dieu-tra-thu-vo-hinh",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/715609/size2/1afbef9a3418e0817d7e61e264d91be2.jpg",
+   "desc": "Một nhà vi sinh vật học sẽ làm việc gì trong một ngày dài? Cùng gặp Ira và sinh vật vô hình mà cô đang nghiên cứu nhé.",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-205027",
+   "title": "Khi mà tớ lớn lên",
+   "author": "Priyadarshini Gogoi",
+   "theme": 4,
+   "kind": "thong-tin",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/205027-when-i-grow-up?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/205027-when-i-grow-up",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/524494/size2/593a3b57ef62de289db490553a419cf1.jpg",
+   "desc": "Lớn lên bạn muốn làm gì? Còn tớ sẽ làm kỹ sư. Hãy cùng tớ xem kỹ sư sẽ làm gì nhé!",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": [
+    21
+   ]
+  },
+  {
+   "id": "sw-19690",
+   "title": "Chuyến bay đầu tiên của Raju",
+   "author": "Nandita Jayaraj",
+   "theme": 4,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/19690-chuyen-bay-dau-tien-cua-raju?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/19690-chuyen-bay-dau-tien-cua-raju",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/713806/size2/2625fe2f51bccee02b4391276a85eca7.jpg",
+   "desc": "Đó là một ngày trọng đại đối với Raju. Hãy xem cậu ấy chuẩn bị cho chuyến bay đặc biệt này như thế nào nhé.",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-609354",
+   "title": "Hành trình đến Buồng lái của Arya",
+   "author": "Nandita Jayaraj",
+   "theme": 4,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/609354-hanh-trinh-den-buong-lai-cua-arya?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/609354-hanh-trinh-den-buong-lai-cua-arya",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/713815/size2/86bf40b3b913d9d94bc04157998a8257.jpg",
+   "desc": "Arya luôn mơ ước được bay lượn. Thắt dây an toàn của bạn nào, và đồng hành cùng cô ấy trên hành trình cất cánh chuyến bay đầu tiên.",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-660933",
+   "title": "Nỗi sợ sân khấu",
+   "author": "Yamini Vijayan",
+   "theme": 4,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/660933-stage-fright?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/660933-stage-fright",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/524458/size2/494a9f0a61a10b2065089e090ff8017f.jpg",
+   "desc": "Champa yêu ca hát. Nhưng cô ấy không thể hát trên sân khấu. Vậy liệu cô ấy sẽ dám đối mặt với đám đông khổng lồ trên trường cô ấy vào ngày Thường niên chứ?",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": [
+    14
+   ]
+  },
+  {
+   "id": "sw-609722",
+   "title": "Mangalyaan: Con Tàu Du Hành Đến Sao Hoả",
+   "author": "Nikhil Gulati",
+   "theme": 4,
+   "kind": "thong-tin",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/609722-mangalyaan-con-tau-du-hanh-den-sao-hoa?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/609722-mangalyaan-con-tau-du-hanh-den-sao-hoa",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/720045/size2/2d5d71e713132473aa21890cddff485e.jpg",
+   "desc": "Nhảy lên con tàu vũ trụ mang tên Mangalyaan nào bạn ơi! Đích đến của chúng ta chính là Sao Hỏa. Chúng ta sẽ bay qua Mặt Trăng và du hành sang phía bên kia Mặt Trời. Lên…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-610873",
+   "title": "Cô gái Say mê Con số: Chiến binh Dữ liệu Prukalpa Sankar",
+   "author": "Shreyasi Singh",
+   "theme": 4,
+   "kind": "thong-tin",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/610873-co-gai-say-me-con-so-chien-binh-du-lieu-prukalpa-sankar?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/610873-co-gai-say-me-con-so-chien-binh-du-lieu-prukalpa-sankar",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/718388/size2/20706d3f0f69d8952f5afdb3b86786f6.jpg",
+   "desc": "Prukalpa Sankar yêu những con số. Chúng giúp cô nhìn ra những khuôn mẫu và giải quyết các vấn đề của cộng đồng. Ta tự hỏi, bằng cách nào mà cô ấy làm được điều đó?",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": [
+    21
+   ]
+  },
+  {
+   "id": "sw-625356",
+   "title": "Kanu dadu chân trần",
+   "author": "Ananya Dasgupta",
+   "theme": 4,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/625356-kanu-dadu-chan-tran?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/625356-kanu-dadu-chan-tran",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/362417/size2/45998f2b66540b0461b38115b3ef0cf4.jpg",
+   "desc": "Chinar đam mê môn bóng đá. Cô muốn giành chiến thắng World Cup (Giải vô địch bóng đá thế giới) khi cô lớn lên. Vào một ngày, khi hỏi mẹ mua cho mình một đôi giày mới, cô…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": [
+    14
+   ]
+  },
+  {
+   "id": "sw-622134",
+   "title": "Anh trai tôi",
+   "author": "Munshi Premchand",
+   "theme": 5,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/622134-anh-trai-toi?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/622134-anh-trai-toi",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/526077/size2/eeb09f48b43bd15afb126b9d2f8cef28.jpg",
+   "desc": "Người anh trai đắm mình vào sách vở và các công thức. Người em trai mê mẩn ong bướm và những con diều bay lạc. Người anh trai học ngày đêm và gần như không làm điều gì…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": [
+    17
+   ]
+  },
+  {
+   "id": "sw-617046",
+   "title": "Bonda và Devi",
+   "author": "Roopa Pai",
+   "theme": 1,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/617046-bonda-va-devi?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/617046-bonda-va-devi",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/723790/size2/52bbadeb3606658617b9a6032bc22021.jpg",
+   "desc": "Bạn thân có nhất thiết phải giống nhau không? Devi và Bonda là bạn thân của nhau, nhưng Devi là một bé gái, trong khi Bonda là... Chà, cậu ấy có thể nâng những chiếc…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-646418",
+   "title": "Âm thanh bí mật của Roy",
+   "author": "Yamini Vijayan",
+   "theme": 1,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/646418-am-thanh-bi-mat-cua-roy?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/646418-am-thanh-bi-mat-cua-roy",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/717407/size2/2ceccd52eb887c7a45da3ee2d7871842.jpg",
+   "desc": "Không ai được phát hiện ra Roy đang đeo chiếc vòng chân leng keng của bà. Nhưng việc giữ bí mật khó hơn Roy tưởng tượng và cậu cảm thấy tội lỗi đè nặng. Làm thế nào Roy…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-361880",
+   "title": "Cách tiết kiệm hạt giống",
+   "author": "Bijal Vachharajani",
+   "theme": 6,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/361880-the-seed-savers?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/361880-the-seed-savers",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/89005/size2/c376949d6d1c81338903a0c7d238c634.jpg",
+   "desc": "Không có hạt giống sẽ không có thức ăn để ăn. Lấy cảm hứng từ một sự kiện có thật trong đời thực, đây là câu chuyện về một ngôi làng cùng nhau mở ngân hàng hạt giống.",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-613364",
+   "title": "Những sinh vật Thời xưa",
+   "author": "Veena Prasad",
+   "theme": 2,
+   "kind": "thong-tin",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/613364-nhung-sinh-vat-thoi-xua?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/613364-nhung-sinh-vat-thoi-xua",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/724109/size2/ffde7fb4ad46096f5a5b5ac794c0dfce.jpg",
+   "desc": "Bạn có bao giờ tự hỏi, hành tinh triệu năm về trước trông như thế nào không? Giống loài nào từng lang thang trên Trái Đất? Có cây gì trong những cánh rừng thời tiền sử?…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-620673",
+   "title": "Ai dựng xây cơ thể",
+   "author": "Supriya Nair",
+   "theme": 1,
+   "kind": "thong-tin",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/620673-ai-dung-xay-co-the?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/620673-ai-dung-xay-co-the",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/146763/size2/cd20c6624ef8ec0ffae3fcba78318c40.jpg",
+   "desc": "Vava bị ấn tượng bởi em gái cậu biết cách tự tạo ra tóc, lá phổi của em và phát triển đôi chân khi em còn trong bụng mẹ. Tham gia cùng cậu trong hành trình khám phá cách…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-90166",
+   "title": "Giếng Phật",
+   "author": "MIỀN TRUNG | Chương III - Tích",
+   "theme": 7,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/90166-the-well?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/90166-the-well",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/129734/size2/51ff571ace7d6306e18223b8fd09f461.jpg",
+   "desc": "Truyền thuyết về chiếc Giếng trên núi Thiên Ấn (Quảng Ngãi)",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-612149",
+   "title": "Truyện Loài Rùa",
+   "author": "Kartik Shanker",
+   "theme": 8,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/612149-truyen-loai-rua?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/612149-truyen-loai-rua",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/27753/size2/e21f0014824d4500d005ff02b9529442.jpg",
+   "desc": "Bên dưới màn đêm đen, những quả trứng rùa vích non nở dưới ánh nắng đã sưởi ấm chúng, nơi vùng biển thuần, người dẫn chuyện của chúng ta là một cô bé rùa non, hạnh phúc…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-615666",
+   "title": "Thế giới tươi đẹp của chúng ta",
+   "author": "Bibek Bhattacharya",
+   "theme": 8,
+   "kind": "thong-tin",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/615666-the-gioi-tuoi-dep-cua-chung-ta?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/615666-the-gioi-tuoi-dep-cua-chung-ta",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/621795/size2/bf212bf61e522b6f4d6d83b07ad4934f.jpg",
+   "desc": "Loài người đã xuất hiện được khoảng 200 ngàn năm. Nhưng trong 250 năm gần đây, chúng ta đã tạo ra một con quái vật: biến đổi khí hậu. Con quái vật này đang khiến hành…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-609341",
+   "title": "Truy tìm Nguồn nước bị Mất tích",
+   "author": "Shalini Srinivasan",
+   "theme": 8,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/609341-truy-tim-nguon-nuoc-bi-mat-tich?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/609341-truy-tim-nguon-nuoc-bi-mat-tich",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/724112/size2/1c190e70406411ab7431038cc2aaea88.jpg",
+   "desc": "Khi bể chứa nước trong làng của Ranj cạn nước, cô bắt đầu thực hiện sứ mệnh tìm kiếm nguồn nước bị mất tích. Hãy tham gia phá án cùng thám tử Ranj nhé.",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "sw-617520",
+   "title": "Tâm cây",
+   "author": "Radha Rangarajan",
+   "theme": 2,
+   "kind": "thong-tin",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/617520-tam-cay?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/617520-tam-cay",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/716359/size2/c8fe91246e9c51abbdb60013eab5f3df.jpg",
+   "desc": "Bạn có biết cây là một người kể chuyện? Lắng nghe thật kỹ lời thì thầm của chúng kể về câu chuyện - về đám cháy và cơn mưa, về mùa hè và mùa đông, của quá khứ và tương…",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": [
+    6,
+    12
+   ]
+  },
+  {
+   "id": "sw-636575",
+   "title": "Oóps, cá nóc đi tới",
+   "author": "Sejal Mehta",
+   "theme": 5,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://storyweaver.org.in/stories/show-in-iframe/636575-oops-ca-noc-di-toi?iframe=true",
+   "link": "https://storyweaver.org.in/en/stories/636575-oops-ca-noc-di-toi",
+   "cover": "https://storage.googleapis.com/static.storyweaver.org.in/illustration_crops/724195/size2/7c77fc33d367383329d2c2e7c042303b.jpg",
+   "desc": "Một chú cá nóc con bị mắc kẹt trong một vũng nước biển nông. Liệu nó có tìm được đường trở về nhà trên biển không?",
+   "source": "StoryWeaver, CC BY 4.0",
+   "weeks": []
+  },
+  {
+   "id": "tg-tam-cam",
+   "title": "Tấm Cám",
+   "author": "Truyện kể",
+   "theme": 1,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://thegioicotich.com/tam-cam/",
+   "link": "https://thegioicotich.com/tam-cam/",
+   "desc": "Gợi ý tuần 2. Có tình tiết trừng phạt, nên đọc cùng người lớn.",
+   "source": "thegioicotich.com (nguồn trong sáng kiến)",
+   "weeks": [
+    2
+   ]
+  },
+  {
+   "id": "tg-thach-sanh",
+   "title": "Thạch Sanh – Lý Thông",
+   "author": "Truyện kể",
+   "theme": 6,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://thegioicotich.com/thach-sanh/",
+   "link": "https://thegioicotich.com/thach-sanh/",
+   "desc": "Chàng dũng sĩ thật thà diệt chằn tinh, cứu công chúa.",
+   "source": "thegioicotich.com (nguồn trong sáng kiến)",
+   "weeks": []
+  },
+  {
+   "id": "tg-cho-soi-va-de-con",
+   "title": "Chó sói và dê con",
+   "author": "Truyện kể",
+   "theme": 3,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://thegioicotich.com/cho-soi-va-de-con/",
+   "link": "https://thegioicotich.com/cho-soi-va-de-con/",
+   "desc": "Truyện ngụ ngôn về sự nhanh trí.",
+   "source": "thegioicotich.com (nguồn trong sáng kiến)",
+   "weeks": []
+  },
+  {
+   "id": "tg-kien-va-chim-bo-cau",
+   "title": "Kiến và chim bồ câu",
+   "author": "Truyện kể",
+   "theme": 5,
+   "kind": "van-hoc",
+   "mode": "embed",
+   "embed": "https://thegioicotich.com/kien-va-chim-bo-cau/",
+   "link": "https://thegioicotich.com/kien-va-chim-bo-cau/",
+   "desc": "Truyện ngụ ngôn về lòng tốt và sự biết ơn.",
+   "source": "thegioicotich.com (nguồn trong sáng kiến)",
+   "weeks": [
+    16
+   ]
+  },
+  {
+   "id": "ct-122",
+   "title": "Thánh Gióng",
+   "author": "Truyện dân gian",
+   "theme": 7,
+   "kind": "van-hoc",
+   "mode": "link",
+   "link": "https://cotich.net/truyen-thuyet-thanh-giong-a122.html",
+   "desc": "Trang nguồn không cho hiển thị trong ứng dụng, em mở ở thẻ mới.",
+   "source": "cotich.net (nguồn trong sáng kiến)",
+   "weeks": []
+  },
+  {
+   "id": "ct-124",
+   "title": "Con Rồng cháu Tiên",
+   "author": "Truyện dân gian",
+   "theme": 7,
+   "kind": "van-hoc",
+   "mode": "link",
+   "link": "https://cotich.net/truyen-thuyet-con-rong-chau-tien-a124.html",
+   "desc": "Trang nguồn không cho hiển thị trong ứng dụng, em mở ở thẻ mới.",
+   "source": "cotich.net (nguồn trong sáng kiến)",
+   "weeks": []
+  },
+  {
+   "id": "ct-45",
+   "title": "Sự tích cây vú sữa",
+   "author": "Truyện dân gian",
+   "theme": 4,
+   "kind": "van-hoc",
+   "mode": "link",
+   "link": "https://cotich.net/su-tich-cay-vu-sua-a45.html",
+   "desc": "Trang nguồn không cho hiển thị trong ứng dụng, em mở ở thẻ mới.",
+   "source": "cotich.net (nguồn trong sáng kiến)",
+   "weeks": [
+    17
+   ]
+  },
+  {
+   "id": "ct-316",
+   "title": "Sự tích bánh chưng, bánh dày",
+   "author": "Truyện dân gian",
+   "theme": 6,
+   "kind": "van-hoc",
+   "mode": "link",
+   "link": "https://cotich.net/su-tich-banh-chung-banh-day-a316.html",
+   "desc": "Trang nguồn không cho hiển thị trong ứng dụng, em mở ở thẻ mới.",
+   "source": "cotich.net (nguồn trong sáng kiến)",
+   "weeks": []
+  },
+  {
+   "id": "tv-42",
+   "title": "Dế Mèn phiêu lưu kí",
+   "author": "Tô Hoài",
+   "theme": 1,
+   "kind": "van-hoc",
+   "mode": "paper",
+   "link": null,
+   "desc": "Sách còn bản quyền: em tìm ở tủ sách lớp hoặc thư viện trường.",
+   "source": "Sách giấy, có trong sáng kiến",
+   "weeks": []
+  },
+  {
+   "id": "tv-43",
+   "title": "Hoàng tử bé",
+   "author": "Antoine de Saint-Exupéry",
+   "theme": 2,
+   "kind": "van-hoc",
+   "mode": "paper",
+   "link": null,
+   "desc": "Sách còn bản quyền: em tìm ở tủ sách lớp hoặc thư viện trường.",
+   "source": "Sách giấy, có trong sáng kiến",
+   "weeks": []
+  },
+  {
+   "id": "tv-44",
+   "title": "Điều kỳ diệu",
+   "author": "R. J. Palacio",
+   "theme": 1,
+   "kind": "van-hoc",
+   "mode": "paper",
+   "link": null,
+   "desc": "Sách còn bản quyền: em tìm ở tủ sách lớp hoặc thư viện trường.",
+   "source": "Sách giấy, có trong sáng kiến",
+   "weeks": []
+  },
+  {
+   "id": "tv-45",
+   "title": "Cây táo yêu thương",
+   "author": "Shel Silverstein",
+   "theme": 4,
+   "kind": "van-hoc",
+   "mode": "paper",
+   "link": null,
+   "desc": "Sách còn bản quyền: em tìm ở tủ sách lớp hoặc thư viện trường.",
+   "source": "Sách giấy, có trong sáng kiến",
+   "weeks": []
+  },
+  {
+   "id": "tv-46",
+   "title": "Đảo chìm Trường Sa",
+   "author": "Trần Đăng Khoa",
+   "theme": 6,
+   "kind": "van-hoc",
+   "mode": "paper",
+   "link": null,
+   "desc": "Sách còn bản quyền: em tìm ở tủ sách lớp hoặc thư viện trường.",
+   "source": "Sách giấy, có trong sáng kiến",
+   "weeks": []
+  }
+ ]
+}
